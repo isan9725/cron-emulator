@@ -470,7 +470,7 @@ export class GenerateRandomDataService {
                 volL1L2: faker.number.float({ min: minVl1l2, max: maxVl1l2, fractionDigits: 15 }),
                 volL1L3: faker.number.float({ min: minVl1l3, max: maxVl1l3, fractionDigits: 15 }),
                 volL2L3: faker.number.float({ min: minVl2l3, max: maxVl2l3, fractionDigits: 15 }),
-                uuidMeter: `UUIDMETER${index}`,
+                uuidMeter: `${process.env.ID_METER}${index}`,
                 target: 'board',
             };
             finalArray.push(obj);
